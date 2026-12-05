@@ -20,17 +20,18 @@ jobs:
           python3 - <<'PY'
           import json, subprocess, re
 
-          repos = ["murmur", "ptylon", "clawdigest-mcp", "ruswitch", "infralearn"]
+          repos = ["murmur", "bb-plugin-murmur", "ptylon", "clawdigest-mcp", "ruswitch", "infralearn"]
           rows = []
           for r in repos:
               out = subprocess.run(
-                  ["gh", "api", f"repos/alexfrmn/{r}/releases?per_page=3",
-                   "--jq", '[.[] | {tag: .tag_name, url: .html_url, date: .published_at}]'],
+                  ["gh", "api", f"repos/alexfrmn/{r}/releases?per_page=5",
+                   "--jq", '[.[] | select(.prerelease == false and .draft == false) | {tag: .tag_name, url: .html_url, date: .published_at}]'],
                   capture_output=True, text=True)
               if out.returncode != 0:
                   continue
               for rel in json.loads(out.stdout or "[]"):
-                  rows.append((rel["date"], r, rel["tag"], rel["url"]))
+                  if rel.get("date"):
+                      rows.append((rel["date"], r, rel["tag"], rel["url"]))
 
           rows.sort(reverse=True)
           if rows:
