@@ -29,12 +29,12 @@
 
 ### Recent releases
 <!-- releases starts -->
+[murmur v2.14.0](https://github.com/alexfrmn/murmur/releases/tag/v2.14.0) — 2026-12-05  
 [murmur v2.13.0](https://github.com/alexfrmn/murmur/releases/tag/v2.13.0) — 2026-12-05  
 [bb-plugin-murmur v0.7.0](https://github.com/alexfrmn/bb-plugin-murmur/releases/tag/v0.7.0) — 2026-12-05  
 [murmur v2.12.0](https://github.com/alexfrmn/murmur/releases/tag/v2.12.0) — 2026-09-28  
 [ptylon v1.0.0](https://github.com/alexfrmn/ptylon/releases/tag/v1.0.0) — 2026-07-13  
 [ptylon v0.1.1](https://github.com/alexfrmn/ptylon/releases/tag/v0.1.1) — 2026-07-13  
-[ptylon v0.1.0](https://github.com/alexfrmn/ptylon/releases/tag/v0.1.0) — 2026-07-13  
 <!-- releases ends -->
 
 ### Where I come from
